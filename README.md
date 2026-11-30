@@ -90,7 +90,7 @@ The following options are also supported:
 
 ```bash
 system-updater-runner -l
-system-updater-runner /l
+
 ```
 
 Logs are saved under:
